@@ -2,8 +2,6 @@
 
 90-second timer; merges add time.
 
-Built by Shimran Alam with Gemini Canvas. Live and playable.
-
-Play: https://share.gemini.google/2TFzsdfjf3SI
+A project by Shimran Alam.
 
 ![BLITZ 2048 demo](demo.svg)
